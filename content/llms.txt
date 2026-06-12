@@ -18,7 +18,7 @@
 
 ## 精选文章 Featured
 
-- [如何达到 OpenAI / Anthropic 员工的 AI 认识水平](https://bob798.github.io/2026-05-15-如何达到-openai-anthropic-员工的-ai-认识水平)
+- [SSH Key 轮换：本地换了新 key，服务器旧 key 怎么办？](https://bob798.github.io/dev-tools/2026-05-12-ssh-key-rotation-and-server-deletion)
 - [OMC 实战指南：从场景出发，选对多智能体工作流](https://bob798.github.io/claude-code/2026-04-15-omc-review-and-discussion-guide)
 - [Spring AI Advisor：LLM 调用链上的 AOP](https://bob798.github.io/spring-ai/2026-05-11-spring-ai-advisor-explained)
 - [RAG 实践：PaddleOCR 解析 Word 文档](https://bob798.github.io/2026-04-14-rag-paddleocr-word-parsing)
@@ -35,5 +35,6 @@
 
 ## Optional
 
+- [llms-full.txt（全文内联，一次抓全）](https://bob798.github.io/llms-full.txt): 已发布文章全文合集，供 LLM 一次性读取。
 - [RSS Feed](https://bob798.github.io/index.xml)
 - [Sitemap](https://bob798.github.io/sitemap.xml)
