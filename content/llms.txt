@@ -1,0 +1,39 @@
+# Bob's Digital Garden
+
+> Bob 的数字花园 —— 一名从后端工程师转型的 AI 应用工程师的技术探索、项目实践与学习思考。重点方向：AI Agent / 多智能体编排、MCP（模型上下文协议）、RAG（检索增强生成）、LLM 应用工程、AI 产品。
+
+站点为个人知识库（基于 Quartz 构建），中文为主。作者 Bob，GitHub @bob798，Email xbb798@gmail.com。
+
+## 系列文章 Series
+
+- [Claude Code 系列](https://bob798.github.io/claude-code/): 多智能体编排、oh-my-claudecode (OMC)、AI 编程工作流。
+- [Spring AI 系列](https://bob798.github.io/spring-ai/): Java 工程师视角的 LLM 应用开发，含 Spring AI Advisor、调用链 AOP。
+- [开发工具与工程实践](https://bob798.github.io/dev-tools/): Git、SSH、终端工具、博客自动化等日常工程经验。
+- [AI 项目实践](https://bob798.github.io/ai-projects/): 真实问题的 AI 项目复盘。
+
+## 知识库 Knowledge Base
+
+- [AI Handbook · AI 工程师知识手册](https://bob798.github.io/ai-handbook/): MCP / Agent / RAG 完整学习路径，含交互式笔记。
+- [关于我 About](https://bob798.github.io/about): 作者背景与技术旅程。
+
+## 精选文章 Featured
+
+- [如何达到 OpenAI / Anthropic 员工的 AI 认识水平](https://bob798.github.io/2026-05-15-如何达到-openai-anthropic-员工的-ai-认识水平)
+- [OMC 实战指南：从场景出发，选对多智能体工作流](https://bob798.github.io/claude-code/2026-04-15-omc-review-and-discussion-guide)
+- [Spring AI Advisor：LLM 调用链上的 AOP](https://bob798.github.io/spring-ai/2026-05-11-spring-ai-advisor-explained)
+- [RAG 实践：PaddleOCR 解析 Word 文档](https://bob798.github.io/2026-04-14-rag-paddleocr-word-parsing)
+
+## 子站 Sub-site
+
+- [AI 创始人 & 研究员深度访谈分析](https://bob798.github.io/ai-founder-interviews/): 对张小珺商业访谈录、WhynotTV、雪球《方略》等 AI 长访谈的结构化深度拆解（段永平、姚顺宇、翁家翌、何小鹏、杨植麟 Kimi、罗福莉、张鹏 智谱）。该子站自带 [llms.txt](https://bob798.github.io/ai-founder-interviews/llms.txt)。
+
+## 开源项目 Projects
+
+- [Speakeasy](https://github.com/bob798/speakeasy): AI 陪伴式英语私教。
+- [AI Handbook](https://github.com/bob798/ai-handbook): AI 工程师知识手册。
+- [AI Job Matcher](https://github.com/bob798/ai-job-matcher): AI 驱动的 JD 分析与简历匹配。
+
+## Optional
+
+- [RSS Feed](https://bob798.github.io/index.xml)
+- [Sitemap](https://bob798.github.io/sitemap.xml)
